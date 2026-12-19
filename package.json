@@ -1,0 +1,36 @@
+{
+  "name": "taoxianju",
+  "version": "1.0.0",
+  "private": true,
+  "scripts": {
+    "dev": "next dev --port 3017",
+    "start": "next start --port 3017",
+    "build": "next build",
+    "typecheck": "next typegen && tsc --noEmit",
+    "check:redlines": "node --import tsx 测试脚本/内容合规检查.ts",
+    "test:all": "node --import tsx 测试脚本/综合测试.ts && node --import tsx 测试脚本/扩展测试.ts",
+    "capture": "node 测试脚本/自动截图.mjs",
+    "preview:build": "node 互动演示/构建演示.mjs"
+  },
+  "dependencies": {
+    "next": "15",
+    "react": "19",
+    "react-dom": "19",
+    "lucide-react": "^0.511.0",
+    "qrcode.react": "4",
+    "recharts": "3",
+    "tailwindcss": "4",
+    "@tailwindcss/postcss": "4"
+  },
+  "devDependencies": {
+    "@types/node": "22",
+    "@types/react": "19",
+    "@types/react-dom": "19",
+    "typescript": "5",
+    "tsx": "4",
+    "playwright": "1",
+    "prettier": "3",
+    "esbuild": "0.28.2"
+  },
+  "description": "陶仙居智慧小店经营中枢 · SAIG T03"
+}
